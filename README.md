@@ -1,6 +1,6 @@
 # HentaiPark Aggregate
 
-非官方第三方站点索引。仅供达到所在地法定年龄的用户使用。默认订阅精选 32 个站点，覆盖漫画 11、图集 10、动画 2、其他视频 9。未收录小说和音声。站点可能重复、失效或需要登录。插件由各上游作者维护，本站不托管插件脚本。
+非官方第三方站点索引。仅供达到所在地法定年龄的用户使用。默认订阅保留 5 个第三方站点。漫画为动漫屋、腐漫画，图集为次元宝箱、91图图，视频为夜社。未单独收录小说或音声插件。综合站内部可能仍有其他栏目。站点可能重复、失效或需要登录。插件由各上游作者维护，本站不托管插件脚本。
 
 在「我的 → 站点 → ＋」粘贴以下地址，预览后勾选需要的站点并确认安装。
 
@@ -8,9 +8,11 @@
 https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/index.json
 ```
 
-如需保留原来的 678 项，可使用[全量订阅](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/full.json)。两个订阅有重叠，建议二选一。
+[上一版 32 项快照](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/archive/selected-32.json)
 
-精选版依据公开列表、单个内容页面的匿名访问和插件哈希检查筛选。未验证播放、完整阅读、登录或各地区网络可用性。
+如需保留原来的 678 项，可使用[全量订阅](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/full.json)。各版本有重叠，建议只选一个。
+
+精选版按单一网络的匿名抽样筛选。漫画检查目录、章节页和图片样本，未确认完整翻页。图集抽测正文图片，视频抽测公开 HLS 首段。未验证播放、完整阅读、登录或各地区网络可用性。
 
 每个 url 指向上游具体提交，sha256 用于核对文件内容。哈希一致无法保证代码安全，请自行审查来源和权限。上游删除文件或仓库可能导致下载失败。
 
