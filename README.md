@@ -1,6 +1,6 @@
 # HentaiPark Aggregate
 
-非官方第三方站点索引。仅供达到所在地法定年龄的用户使用。默认订阅收录 11 个第三方站点。漫画为动漫屋、腐漫画、极速漫画，图集为次元宝箱、91图图、Cos波蕾、XXCosplay、30Galleries，视频为夜社、AVBEBE、Xstream。未单独收录小说或音声插件。综合站内部可能仍有其他栏目。站点可能重复、失效或需要登录。插件由各上游作者维护，本站不托管插件脚本。
+非官方第三方站点索引。仅供达到所在地法定年龄的用户使用。默认订阅收录 8 个第三方站点，按特定代理网络下的抽样结果选择。视频包括夜社、JAVFC2，漫画为极速漫画，图集和插画包括 BuonDua、Wallhaven、Cos波蕾、4KUP、COS美图社。未单独收录小说或音声插件。综合站内部可能仍有其他栏目。站点可能重复、失效或需要登录。插件由各上游作者维护，本站不托管插件脚本。
 
 在「我的 → 站点 → ＋」粘贴以下地址，预览后勾选需要的站点并确认安装。
 
@@ -8,13 +8,11 @@
 https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/index.json
 ```
 
-[精简版 5 项快照](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/archive/selected-5.json) · [32 项快照](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/archive/selected-32.json)
+[11 项快照](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/archive/selected-11.json) · [精简版 5 项快照](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/archive/selected-5.json) · [32 项快照](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/archive/selected-32.json)
 
 如需保留原来的 678 项，可使用[全量订阅](https://raw.githubusercontent.com/wangziyi12939/HentaiPark-Aggregate/main/full.json)。各版本有重叠，建议只选一个。
 
-精选版按单一网络的匿名抽样筛选。漫画检查目录、章节页和图片样本，未确认完整翻页。图集抽测正文图片，视频抽测公开媒体片段，AVBEBE 和 Xstream 仅部分链接通过，无法保证正片播放或所有线路均可用。未验证播放、完整阅读、登录或各地区网络可用性。
-
-每个 url 指向上游具体提交，sha256 用于核对文件内容。哈希一致无法保证代码安全，请自行审查来源和权限。上游删除文件或仓库可能导致下载失败。
+本次通过代理抽测公开页面、图片片段及连续视频分段，并对视频首段试解码。未在手机端完整播放、翻页或登录。官方内置来源不包含在索引中。
 
 ## 维护
 

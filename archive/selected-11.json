@@ -1,0 +1,140 @@
+{
+  "name": "HentaiPark 精选 11",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "dm5com",
+      "name": "动漫屋",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "description": "动漫屋 中文漫画（HTML 解析 + 章节图直链）",
+      "apiVersion": 2,
+      "sha256": "d6f894bdee8cf33163b93a7a958ef7d18793f47ff3d17ebe1550650ef90b93de",
+      "url": "https://raw.githubusercontent.com/DXlaboratory/HentaiPark-Sources-CN/69d40072cf4fa3612990ec38b0a5aa3ce356d885/dm5com.js"
+    },
+    {
+      "key": "ciyuanbaoxiang",
+      "name": "次元宝箱",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "gallery",
+      "description": "中文 cosplay/写真图集，支持最新与搜索",
+      "apiVersion": 2,
+      "sha256": "68aa07c6678f008b0c82b5c6614be048ca09f06f4291cb6e2dea0f1a768f9a46",
+      "url": "https://raw.githubusercontent.com/DXlaboratory/HentaiPark-Sources-CN/0498c86628aacd6043754a8c46f3c4a6a518c113/ciyuanbaoxiang.js"
+    },
+    {
+      "key": "yeshe",
+      "name": "夜社",
+      "version": "0.4.2",
+      "minAppVersion": "0.13.3",
+      "type": "video",
+      "category": "adult",
+      "description": "夜社：一级分类对齐站内导航（首页/视频/动漫/有声/漫画/写真/小说/影视），子分类进筛选，支持阅读与原生播放",
+      "sha256": "fdfe52fed7f89fb768e4dfc5bbc27f5fc5c3f38306a127ece6e37f5ff2596007",
+      "apiVersion": 2,
+      "appDomain": "成人视频",
+      "url": "https://raw.githubusercontent.com/HSwupolkt/hentaipark-site-plugins/4cd15381770d6c1d454b444e24b2f23419558163/sources/yeshe.js"
+    },
+    {
+      "key": "tutu91",
+      "name": "91图图",
+      "version": "0.0.3",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "亚洲模特与写真套图，在线看图，最新优先",
+      "sha256": "07f4c5be1a885c5df9ed248d052e6f99bc1a4db3ca59e6efbe868c051c4f1ea4",
+      "apiVersion": 2,
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/f93bea3c3ee758b5d6a59a51e648a815be0d70ce/assets/sources/tutu91.js"
+    },
+    {
+      "key": "fumanhuacom",
+      "name": "腐漫画 (BL)",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "description": "腐漫画 (BL) 中文漫画（HTML 解析 + 章节图直链）",
+      "apiVersion": 2,
+      "sha256": "5c69476aa925a4047494ca2a2e2bd390574ec068e3fb477b00becdad4481b1bf",
+      "url": "https://raw.githubusercontent.com/DXlaboratory/HentaiPark-Sources-CN/69d40072cf4fa3612990ec38b0a5aa3ce356d885/fumanhuacom.js"
+    },
+    {
+      "key": "cosblay",
+      "name": "Cos波蕾",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "description": "中文图集站，中国内容",
+      "sha256": "766c3a87f49b95ca515b26ac50127cb16347cfb96d186955ae2e9a727c0af513",
+      "apiVersion": 2,
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/f93bea3c3ee758b5d6a59a51e648a815be0d70ce/assets/sources/cosblay.js"
+    },
+    {
+      "key": "xxcosplay",
+      "name": "XXCosplay",
+      "version": "0.0.3",
+      "minAppVersion": "0.14.0",
+      "type": "comic",
+      "category": "gallery",
+      "description": "Cosplay 写真图集，最新优先",
+      "sha256": "4f1c988a464f5f4af44c6a79c66f0f643e0e9dfaeb9a0d0e10c5347eaf04c64e",
+      "apiVersion": 2,
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/f93bea3c3ee758b5d6a59a51e648a815be0d70ce/assets/sources/xxcosplay.js"
+    },
+    {
+      "key": "avbebe",
+      "name": "AVBEBE",
+      "version": "0.1.13",
+      "minAppVersion": "0.13.3",
+      "type": "video",
+      "category": "jav",
+      "description": "中文 AV 视频站，支持原站分类、搜索与直链/网页播放",
+      "sha256": "4a9b2c962577bed75399f631fe4d05ef13f32546257adb997c0edc4820792d09",
+      "apiVersion": 2,
+      "appDomain": "JAV",
+      "url": "https://raw.githubusercontent.com/HSwupolkt/hentaipark-site-plugins/4cd15381770d6c1d454b444e24b2f23419558163/sources/avbebe.js"
+    },
+    {
+      "key": "xstream",
+      "name": "Xstream",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "OnlyFans 与素人视频（欧美内容）",
+      "sha256": "6dec194576b3f84481f1c10637e6b417b956952369022c83450beb03fe0fa13a",
+      "apiVersion": 2,
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/f93bea3c3ee758b5d6a59a51e648a815be0d70ce/assets/sources/xstream.js"
+    },
+    {
+      "key": "1kkkcom",
+      "name": "极速漫画",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "comic",
+      "category": "doujin",
+      "description": "极速漫画 中文漫画（HTML 解析 + 章节图直链）",
+      "apiVersion": 2,
+      "sha256": "fb1d283bb59627aa8e1f72e2776c37e17e44604d4fc969ede240101958adcf10",
+      "url": "https://raw.githubusercontent.com/DXlaboratory/HentaiPark-Sources-CN/69d40072cf4fa3612990ec38b0a5aa3ce356d885/1kkkcom.js"
+    },
+    {
+      "key": "30galleries",
+      "name": "30Galleries",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "comic",
+      "category": "gallery",
+      "description": "每日更新裸体写真图集（欧美内容）",
+      "sha256": "a28c09fdd72cc487499e65dbfa8b5ab9802aa439012d57e0434d3a97dcd39533",
+      "apiVersion": 2,
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/f93bea3c3ee758b5d6a59a51e648a815be0d70ce/assets/sources/30galleries.js"
+    }
+  ]
+}
